@@ -1,0 +1,22 @@
+{
+  "term": "202701",
+  "campus": "0",
+  "courses": [
+    {
+      "subject": "ENGE",
+      "number": "1216",
+      "crns": {
+        "15355": "ENGE 1216 Tue/Thu 9:30 AM",
+        "15356": "ENGE 1216 Tue/Thu 9:30 AM",
+        "15357": "ENGE 1216 Tue/Thu 9:30 AM",
+        "15348": "ENGE 1216 Tue/Thu 11:00 AM",
+        "15349": "ENGE 1216 Tue/Thu 11:00 AM",
+        "15358": "ENGE 1216 Tue/Thu 2:00 PM",
+        "15359": "ENGE 1216 Tue/Thu 2:00 PM",
+        "15336": "ENGE 1216 Mon/Wed 1:00 PM",
+        "15337": "ENGE 1216 Mon/Wed 1:00 PM",
+        "15347": "ENGE 1216 Mon/Wed 1:00 PM"
+      }
+    }
+  ]
+}
