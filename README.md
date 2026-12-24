@@ -89,6 +89,10 @@ browser and tap **Desktop site** if a menu below doesn't show.
 
 After that it runs on its own every 30 minutes.
 
+**Test ping anytime:** Actions tab > VT seat alert > Run workflow, turn on
+"Only send a test notification", then tap the green Run workflow button. Your
+phone should get "VT seat alert test" within a minute.
+
 **Why every 30 minutes?** This repo is private. On GitHub's free plan a private
 repo gets 2,000 Actions minutes a month, and every run counts as at least
 1 minute. Every 30 minutes is about 1,440 runs a month, which fits. Every
