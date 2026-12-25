@@ -2,10 +2,10 @@ name: VT seat alert
 
 on:
   schedule:
-    # Every 30 minutes (times are UTC). This keeps a private repo inside the
-    # free 2,000 Actions minutes a month. Use "*/15 * * * *" if the repo is public
-    # or you have GitHub Pro. GitHub may start runs a few minutes late.
-    - cron: "*/30 * * * *"
+    # Every 5 minutes, the fastest GitHub allows. Fine because the repo is public
+    # (unlimited free Actions minutes). If you make it private again, change this
+    # to "*/30 * * * *" or you'll run out of free minutes. GitHub may start runs late.
+    - cron: "*/5 * * * *"
   workflow_dispatch:      # adds a "Run workflow" button for manual runs
     inputs:
       test_notify:

@@ -15,9 +15,10 @@ Hokie Spa and never touches your registration.
   course number, "ONLY OPEN Sections"), sends it, and reads the results page.
   Every CRN on that page has a seat open, so if one of yours shows up, it's open.
 - **Polling:** asking the same question again and again on a timer ("anything
-  open yet?"). Here it's every 30 minutes, which is gentle on VT's server.
+  open yet?"). Here it's every 5 minutes, two small requests each time, which is still gentle on
+  VT's server.
 - **Cron job:** a schedule rule that runs a program at set times. The line
-  `*/30 * * * *` means "every 30 minutes". GitHub Actions can run it on
+  `*/5 * * * *` means "every 5 minutes". GitHub Actions can run it on
   GitHub's computers, so your PC can be off.
 - **State:** `state.json` remembers which sections were open last time. You only
   get a ping when a section goes from full to open, not on every check.
@@ -75,7 +76,7 @@ python vt_seat_alert.py --test-notify
 
 You should get a "VT seat alert test" ping.
 
-## Step 3: run it every 30 minutes on GitHub (PC can be off)
+## Step 3: run it every 5 minutes on GitHub (PC can be off)
 
 The files are already in this repo. On a phone, use github.com in your
 browser and tap **Desktop site** if a menu below doesn't show.
@@ -87,19 +88,18 @@ browser and tap **Desktop site** if a menu below doesn't show.
    and press **Run workflow** once. Open the run to see the log, which lists
    each CRN as open or full.
 
-After that it runs on its own every 30 minutes.
+After that it runs on its own every 5 minutes.
 
 **Test ping anytime:** Actions tab > VT seat alert > Run workflow, turn on
 "Only send a test notification", then tap the green Run workflow button. Your
 phone should get "VT seat alert test" within a minute.
 
-**Why every 30 minutes?** This repo is private. On GitHub's free plan a private
-repo gets 2,000 Actions minutes a month, and every run counts as at least
-1 minute. Every 30 minutes is about 1,440 runs a month, which fits. Every
-15 minutes (about 2,900) would run out. If you make the repo public (free with
-no limit) or get GitHub Pro free through the GitHub Student Developer Pack
-(3,000 minutes), you can change the cron line in
-`.github/workflows/seat-alert.yml` to `*/15 * * * *`.
+**Why every 5 minutes?** This repo is public, and GitHub gives public repos
+unlimited free Actions minutes, so it can check as often as GitHub allows (every
+5 minutes). Your ntfy topic stays hidden as a secret. If you ever make the repo
+private again, change the cron line in `.github/workflows/seat-alert.yml` to
+`*/30 * * * *`: a private repo gets 2,000 free minutes a month for your whole
+account, and every run counts as at least 1 minute.
 
 If a run fails (for example VT's site is down or changed), GitHub emails you
 by default.
