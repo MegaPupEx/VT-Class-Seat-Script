@@ -17,6 +17,22 @@
         "15337": "ENGE 1216 Mon/Wed 1:00 PM",
         "15347": "ENGE 1216 Mon/Wed 1:00 PM"
       }
+    },
+    {
+      "subject": "MATH",
+      "number": "1225",
+      "crns": {
+        "17642": "MATH 1225 MWF 2:30 + Tue 9:30 rec",
+        "17644": "MATH 1225 MWF 2:30 + Thu 12:30 rec",
+        "17647": "MATH 1225 MWF 2:30 + Thu 2:00 rec",
+        "17659": "MATH 1225 MWF 2:30 + Thu 2:00 rec",
+        "17648": "MATH 1225 MWF 2:30 + Tue 2:00 rec",
+        "22059": "MATH 1225 MWF 12:20 + Mon 1:25 rec",
+        "22061": "MATH 1225 MWF 12:20 + Wed 1:25 rec",
+        "22062": "MATH 1225 MWF 12:20 + Fri 1:25 rec",
+        "22064": "MATH 1225 MWF 12:20 + Tue 12:30 rec",
+        "22066": "MATH 1225 MWF 12:20 + Thu 12:30 rec"
+      }
     }
   ]
 }
